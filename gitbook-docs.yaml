@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS MyTabs Tutorial
+  structure:
+    - type: space
+      key: space-mytabs-tutorial
+      title: XOOPS MyTabs Tutorial
+      path: mytabs-tutorial
+      default: true
+      content:
+        directory: ./
